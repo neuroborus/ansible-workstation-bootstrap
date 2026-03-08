@@ -1,0 +1,51 @@
+---
+- name: Configure external APT repositories for selected packages
+  hosts: all
+  become: true
+  vars_files:
+    - ../vars/packages.yml
+    - ../vars/repos.yml
+  vars:
+    selected_apt_names: "{{ package_manifest.apt_packages | map(attribute='name') | list }}"
+    ansible_architecture_map:
+      x86_64: amd64
+      aarch64: arm64
+      armv7l: armhf
+  tasks:
+    - name: Install APT transport prerequisites
+      ansible.builtin.apt:
+        name:
+          - ca-certificates
+          - curl
+          - gnupg
+        state: present
+        update_cache: true
+
+    - name: Ensure APT keyrings directory exists
+      ansible.builtin.file:
+        path: /etc/apt/keyrings
+        state: directory
+        mode: "0755"
+
+    - name: Download repository signing keys when needed
+      ansible.builtin.get_url:
+        url: "{{ item.key_url }}"
+        dest: "{{ item.keyring_path }}"
+        mode: "0644"
+      loop: "{{ external_repositories }}"
+      when: item.when_packages | intersect(selected_apt_names) | length > 0
+      register: repo_key_result
+
+    - name: Add APT repositories when needed
+      ansible.builtin.apt_repository:
+        repo: "{{ item.apt_repo }}"
+        filename: "{{ item.filename }}"
+        state: present
+      loop: "{{ external_repositories }}"
+      when: item.when_packages | intersect(selected_apt_names) | length > 0
+      register: repo_add_result
+
+    - name: Refresh APT cache if repository config changed
+      ansible.builtin.apt:
+        update_cache: true
+      when: repo_key_result.changed or repo_add_result.changed

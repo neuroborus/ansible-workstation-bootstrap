@@ -1,0 +1,33 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor/IDE
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local temp/log files
+*.log
+*.tmp
+*.swp
+*.swo
+output.txt
+*.retry
+.ansible/
+
+# LibreOffice lock files
+inventory/.~lock.*
+
+# Local machine inventory artifacts
+inventory/*
+!inventory/.gitkeep

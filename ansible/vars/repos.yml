@@ -1,0 +1,46 @@
+---
+external_repositories:
+  - name: "docker"
+    when_packages:
+      - "docker-ce"
+      - "docker-buildx-plugin"
+      - "docker-compose-plugin"
+    key_url: "https://download.docker.com/linux/ubuntu/gpg"
+    keyring_path: "/etc/apt/keyrings/docker.asc"
+    apt_repo: "deb [arch={{ ansible_architecture_map[ansible_architecture] | default('amd64') }} signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu {{ ansible_distribution_release }} stable"
+    filename: "docker"
+
+  - name: "cloudflared"
+    when_packages:
+      - "cloudflared"
+    key_url: "https://pkg.cloudflare.com/cloudflare-main.gpg"
+    keyring_path: "/etc/apt/keyrings/cloudflare-main.gpg"
+    apt_repo: "deb [signed-by=/etc/apt/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main"
+    filename: "cloudflared"
+
+  - name: "opera"
+    when_packages:
+      - "opera-stable"
+    key_url: "https://deb.opera.com/archive.key"
+    keyring_path: "/etc/apt/keyrings/opera-archive.key"
+    apt_repo: "deb [signed-by=/etc/apt/keyrings/opera-archive.key] https://deb.opera.com/opera-stable/ stable non-free"
+    filename: "opera-stable"
+
+  - name: "tailscale"
+    when_packages:
+      - "tailscale"
+      - "tailscale-archive-keyring"
+    key_url: "https://pkgs.tailscale.com/stable/ubuntu/{{ ansible_distribution_release }}.noarmor.gpg"
+    keyring_path: "/etc/apt/keyrings/tailscale-archive-keyring.gpg"
+    apt_repo: "deb [signed-by=/etc/apt/keyrings/tailscale-archive-keyring.gpg] https://pkgs.tailscale.com/stable/ubuntu {{ ansible_distribution_release }} main"
+    filename: "tailscale"
+
+  - name: "postgresql-pgdg"
+    when_packages:
+      - "postgresql"
+      - "postgresql-client-17"
+      - "postgresql-common"
+    key_url: "https://www.postgresql.org/media/keys/ACCC4CF8.asc"
+    keyring_path: "/etc/apt/keyrings/apt.postgresql.org.asc"
+    apt_repo: "deb [signed-by=/etc/apt/keyrings/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt {{ ansible_distribution_release }}-pgdg main"
+    filename: "pgdg"

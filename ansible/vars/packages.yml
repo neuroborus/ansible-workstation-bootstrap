@@ -1,0 +1,514 @@
+---
+package_manifest:
+  apt_packages:
+    -
+      name: "acpica-tools"
+      version: "20230628-1"
+      pin_version: false
+      notes: "ACPICA tools for the development and debug of ACPI tables Recommendation: migrate."
+    -
+      name: "adb"
+      version: "1:34.0.4-1build3"
+      pin_version: false
+      notes: "Android Debug Bridge Recommendation: migrate."
+    -
+      name: "android-sdk-build-tools"
+      version: "29.0.3+9"
+      pin_version: false
+      notes: "Tools for building Android applications Recommendation: migrate."
+    -
+      name: "apache2"
+      version: "2.4.58-1ubuntu8.10"
+      pin_version: false
+      notes: "Apache HTTP Server Recommendation: migrate."
+    -
+      name: "apktool"
+      version: "2.7.0+dfsg-7"
+      pin_version: false
+      notes: "tool for reverse engineering Android apk files Recommendation: migrate."
+    -
+      name: "balena-etcher"
+      version: "2.1.4"
+      pin_version: false
+      notes: "Flash OS images to SD cards and USB drives, safely and easily. Recommendation: migrate."
+    -
+      name: "caddy"
+      version: "2.6.2-6ubuntu0.24.04.3+esm1"
+      pin_version: false
+      notes: "Fast, lightweight web server with automatic HTTPS Recommendation: migrate."
+    -
+      name: "cargo"
+      version: "1.75.0+dfsg0ubuntu1-0ubuntu7.1"
+      pin_version: false
+      notes: "Rust package manager Recommendation: migrate."
+    -
+      name: "cloudflared"
+      version: "2026.2.0"
+      pin_version: false
+      notes: "Cloudflare Tunnel daemon Recommendation: migrate."
+    -
+      name: "cmake"
+      version: "3.28.3-1build7"
+      pin_version: false
+      notes: "cross-platform, open-source make system Recommendation: migrate."
+    -
+      name: "composer"
+      version: "2.7.1-2ubuntu0.1~esm1"
+      pin_version: false
+      notes: "dependency manager for PHP Recommendation: migrate."
+    -
+      name: "cursor"
+      version: "2.5.26-1772083177"
+      pin_version: false
+      notes: "The AI Code Editor. Recommendation: migrate."
+    -
+      name: "ddcutil"
+      version: "1.4.1-1build2"
+      pin_version: false
+      notes: "Control monitor settings - Standalone command line application Recommendation: migrate."
+    -
+      name: "diffutils"
+      version: "1:3.10-1build1"
+      pin_version: false
+      notes: "File comparison utilities Recommendation: migrate."
+    -
+      name: "docker-buildx-plugin"
+      version: "0.31.1-1~ubuntu.24.04~noble"
+      pin_version: false
+      notes: "Docker Buildx plugin extends build capabilities with BuildKit. Recommendation: migrate."
+    -
+      name: "docker-ce"
+      version: "5:29.2.1-1~ubuntu.24.04~noble"
+      pin_version: false
+      notes: "Docker: the open-source application container engine Recommendation: migrate."
+    -
+      name: "docker-compose-plugin"
+      version: "5.0.2-1~ubuntu.24.04~noble"
+      pin_version: false
+      notes: "Docker Compose (V2) plugin for the Docker CLI. Recommendation: migrate."
+    -
+      name: "dos2unix"
+      version: "7.5.1-1"
+      pin_version: false
+      notes: "convert text file line endings between CRLF and LF Recommendation: migrate."
+    -
+      name: "efi-shell-x64"
+      version: "2024.02-2ubuntu0.7"
+      pin_version: false
+      notes: "UEFI Shell for 64-bit x86 architecture Recommendation: migrate."
+    -
+      name: "efibootmgr"
+      version: "18-1build2"
+      pin_version: false
+      notes: "Interact with the EFI Boot Manager Recommendation: migrate."
+    -
+      name: "evtest"
+      version: "1:1.35-1"
+      pin_version: false
+      notes: "utility to monitor Linux input device events Recommendation: migrate."
+    -
+      name: "flatpak"
+      version: "1.14.6-1ubuntu0.1"
+      pin_version: false
+      notes: "Application deployment framework for desktop apps Recommendation: migrate."
+    -
+      name: "gameconqueror"
+      version: "0.17-5build2"
+      pin_version: false
+      notes: "locate and modify a variable in a running process (GUI) Recommendation: migrate."
+    -
+      name: "gir1.2-colord-1.0"
+      version: "1.4.7-1build2"
+      pin_version: false
+      notes: "GObject introspection data for the colord library Recommendation: migrate."
+    -
+      name: "git-all"
+      version: "1:2.43.0-1ubuntu7.3"
+      pin_version: false
+      notes: "fast, scalable, distributed revision control system (all subpackages) Recommendation: migrate."
+    -
+      name: "git-filter-repo"
+      version: "2.38.0-2"
+      pin_version: false
+      notes: "Quickly rewrite git repository history Recommendation: migrate."
+    -
+      name: "git-lfs"
+      version: "3.4.1-1ubuntu0.3+esm2"
+      pin_version: false
+      notes: "Git Large File Support Recommendation: migrate."
+    -
+      name: "golang-go"
+      version: "2:1.22~2build1"
+      pin_version: false
+      notes: "Go programming language compiler, linker, compiled stdlib Recommendation: migrate."
+    -
+      name: "gstreamer1.0-libav"
+      version: "1.24.1-1build1"
+      pin_version: false
+      notes: "ffmpeg plugin for GStreamer Recommendation: migrate."
+    -
+      name: "gstreamer1.0-plugins-bad"
+      version: "1.24.2-1ubuntu4+esm1"
+      pin_version: false
+      notes: "GStreamer plugins from the \"bad\" set Recommendation: migrate."
+    -
+      name: "gstreamer1.0-plugins-ugly"
+      version: "1.24.1-1build1"
+      pin_version: false
+      notes: "GStreamer plugins from the \"ugly\" set Recommendation: migrate."
+    -
+      name: "htop"
+      version: "3.3.0-4build1"
+      pin_version: false
+      notes: "interactive processes viewer Recommendation: migrate."
+    -
+      name: "hunspell-en-au"
+      version: "1:2020.12.07-2"
+      pin_version: false
+      notes: "English (Australia) dictionary for hunspell Recommendation: migrate."
+    -
+      name: "hunspell-en-ca"
+      version: "1:2020.12.07-2"
+      pin_version: false
+      notes: "English (Canada) dictionary for hunspell Recommendation: migrate."
+    -
+      name: "hunspell-en-gb"
+      version: "1:24.2.1-1"
+      pin_version: false
+      notes: "English (GB) dictionary for hunspell Recommendation: migrate."
+    -
+      name: "hunspell-en-za"
+      version: "1:24.2.1-1"
+      pin_version: false
+      notes: "English (South Africa) dictionary for hunspell Recommendation: migrate."
+    -
+      name: "hunspell-fr"
+      version: "1:7.0-1"
+      pin_version: false
+      notes: "French dictionary for hunspell (dependency package) Recommendation: migrate."
+    -
+      name: "hunspell-fr-classical"
+      version: "1:7.0-1"
+      pin_version: false
+      notes: "French dictionary for hunspell (classical version) Recommendation: migrate."
+    -
+      name: "hunspell-ru"
+      version: "1:24.2.1-1"
+      pin_version: false
+      notes: "Russian dictionary for hunspell Recommendation: migrate."
+    -
+      name: "ibus-table-cangjie-big"
+      version: "1.8.12-1"
+      pin_version: false
+      notes: "ibus-table input method: CangJie (big) Recommendation: migrate."
+    -
+      name: "ibus-table-cangjie3"
+      version: "1.8.12-1"
+      pin_version: false
+      notes: "ibus-table input method: CangJie3 Recommendation: migrate."
+    -
+      name: "ibus-table-cangjie5"
+      version: "1.8.12-1"
+      pin_version: false
+      notes: "ibus-table input method: CangJie5 Recommendation: migrate."
+    -
+      name: "imagemagick"
+      version: "8:6.9.12.98+dfsg1-5.2ubuntu0.1~esm7"
+      pin_version: false
+      notes: "image manipulation programs -- binaries Recommendation: migrate."
+    -
+      name: "inkscape"
+      version: "1.2.2-2ubuntu12"
+      pin_version: false
+      notes: "vector-based drawing program Recommendation: migrate."
+    -
+      name: "iw"
+      version: "6.7-1build1"
+      pin_version: false
+      notes: "tool for configuring Linux wireless devices Recommendation: migrate."
+    -
+      name: "libboost-program-options-dev"
+      version: "1.83.0.1ubuntu2"
+      pin_version: false
+      notes: "program options library for C++ (default version) Recommendation: migrate."
+    -
+      name: "libchewing3"
+      version: "0.6.0-1build1"
+      pin_version: false
+      notes: "intelligent phonetic input method library Recommendation: migrate."
+    -
+      name: "libimage-exiftool-perl"
+      version: "12.76+dfsg-1"
+      pin_version: false
+      notes: "library and program to read and write meta information in multimedia files Recommendation: migrate."
+    -
+      name: "libm17n-0"
+      version: "1.8.4-1build2"
+      pin_version: false
+      notes: "multilingual text processing library - runtime Recommendation: migrate."
+    -
+      name: "libnotify-bin"
+      version: "0.8.3-1build2"
+      pin_version: false
+      notes: "sends desktop notifications to a notification daemon (Utilities) Recommendation: migrate."
+    -
+      name: "libopencc1.1"
+      version: "1.1.7+ds1-1ubuntu0.1"
+      pin_version: false
+      notes: "simplified-traditional Chinese conversion library - runtime Recommendation: migrate."
+    -
+      name: "libpinyin15"
+      version: "2.8.1-1build3"
+      pin_version: false
+      notes: "library to deal with PinYin Recommendation: migrate."
+    -
+      name: "libssl-dev"
+      version: "3.0.13-0ubuntu3.7"
+      pin_version: false
+      notes: "Secure Sockets Layer toolkit - development files Recommendation: migrate."
+    -
+      name: "libx11-dev"
+      version: "2:1.8.7-1build1"
+      pin_version: false
+      notes: "X11 client-side library (development headers) Recommendation: migrate."
+    -
+      name: "lnav"
+      version: "0.11.2-1build3"
+      pin_version: false
+      notes: "ncurses-based log file viewer Recommendation: migrate."
+    -
+      name: "mesa-utils"
+      version: "9.0.0-2"
+      pin_version: false
+      notes: "Miscellaneous Mesa utilities -- symlinks Recommendation: migrate."
+    -
+      name: "mitmproxy"
+      version: "8.1.1-2"
+      pin_version: false
+      notes: "SSL-capable man-in-the-middle HTTP proxy Recommendation: migrate."
+    -
+      name: "mysql-server"
+      version: "8.0.45-0ubuntu0.24.04.1"
+      pin_version: false
+      notes: "MySQL database server (metapackage depending on the latest version) Recommendation: migrate."
+    -
+      name: "obs-studio"
+      version: "30.0.2+dfsg-3build1"
+      pin_version: false
+      notes: "recorder and streamer for live video content Recommendation: migrate."
+    -
+      name: "openjdk-17-jdk"
+      version: "17.0.18+8-1~24.04.1"
+      pin_version: false
+      notes: "OpenJDK Development Kit (JDK) Recommendation: migrate."
+    -
+      name: "openjdk-21-jdk-headless"
+      version: "21.0.10+7-1~24.04"
+      pin_version: false
+      notes: "OpenJDK Development Kit (JDK) (headless) Recommendation: migrate."
+    -
+      name: "openssh-server"
+      version: "1:9.6p1-3ubuntu13.14"
+      pin_version: false
+      notes: "secure shell (SSH) server, for secure access from remote machines Recommendation: migrate."
+    -
+      name: "opera-stable"
+      version: "127.0.5778.14"
+      pin_version: false
+      notes: "Fast, secure, easy-to-use web browser Recommendation: migrate."
+    -
+      name: "pciutils"
+      version: "1:3.10.0-2build1"
+      pin_version: false
+      notes: "PCI utilities Recommendation: migrate."
+    -
+      name: "pipx"
+      version: "1.4.3-1"
+      pin_version: false
+      notes: "execute binaries from Python packages in isolated environments Recommendation: migrate."
+    -
+      name: "postgresql"
+      version: "18+287.pgdg24.04+1"
+      pin_version: false
+      notes: "object-relational SQL database (supported version) Recommendation: migrate."
+    -
+      name: "postgresql-client-17"
+      version: "17.7-3.pgdg24.04+1"
+      pin_version: false
+      notes: "front-end programs for PostgreSQL 17 Recommendation: migrate."
+    -
+      name: "postgresql-common"
+      version: "287.pgdg24.04+1"
+      pin_version: false
+      notes: "PostgreSQL database-cluster manager Recommendation: migrate."
+    -
+      name: "protontricks"
+      version: "1.10.5-1"
+      pin_version: false
+      notes: "simple wrapper that does Winetricks things for Proton Recommendation: migrate."
+    -
+      name: "protonvpn-stable-release"
+      version: "1.0.8"
+      pin_version: false
+      notes: "Package to install ProtonVPN GPG key and stable repo Recommendation: migrate."
+    -
+      name: "python3-netifaces"
+      version: "0.11.0-2build3"
+      pin_version: false
+      notes: "portable network interface information - Python 3.x Recommendation: migrate."
+    -
+      name: "python3-wxgtk4.0"
+      version: "4.2.1+dfsg-3build2"
+      pin_version: false
+      notes: "Python 3 interface to the wxWidgets Cross-platform C++ GUI toolkit Recommendation: migrate."
+    -
+      name: "redis-server"
+      version: "5:7.0.15-1ubuntu0.24.04.2"
+      pin_version: false
+      notes: "Persistent key-value database with network interface Recommendation: migrate."
+    -
+      name: "remmina"
+      version: "1.4.35+dfsg-0ubuntu5.1"
+      pin_version: false
+      notes: "GTK+ Remote Desktop Client Recommendation: migrate."
+    -
+      name: "session-manager-plugin"
+      version: "1.2.707.0-1"
+      pin_version: false
+      notes: "Amazon Session Manager Plugin for managing Session Manager APIs. Recommendation: migrate."
+    -
+      name: "slack-desktop"
+      version: "4.47.69"
+      pin_version: false
+      notes: "Slack Desktop Recommendation: migrate."
+    -
+      name: "steam-launcher"
+      version: "1:1.0.0.85"
+      pin_version: false
+      notes: "Launcher for the Steam software distribution service Recommendation: migrate."
+    -
+      name: "steam-libs-amd64"
+      version: "1:1.0.0.85"
+      pin_version: false
+      notes: "Steam libraries metapackage Recommendation: migrate."
+    -
+      name: "tailscale"
+      version: "1.94.1"
+      pin_version: false
+      notes: "The easiest, most secure, cross platform way to use WireGuard + oauth2 + 2FA/SSO Recommendation: migrate."
+    -
+      name: "tailscale-archive-keyring"
+      version: "1.35.181"
+      pin_version: false
+      notes: "GnuPG keys of the Tailscale package archive Recommendation: migrate."
+    -
+      name: "tesseract-ocr"
+      version: "5.3.4-1build5"
+      pin_version: false
+      notes: "Tesseract command line OCR tool Recommendation: migrate."
+    -
+      name: "tree"
+      version: "2.1.1-2ubuntu3.24.04.2"
+      pin_version: false
+      notes: "displays an indented directory tree, in color Recommendation: migrate."
+    -
+      name: "uefitool-cli"
+      version: "0.28.0+A66-1build2"
+      pin_version: false
+      notes: "UEFI firmware image viewer and editor - CLI version Recommendation: migrate."
+    -
+      name: "unrar"
+      version: "1:7.0.7-1build1"
+      pin_version: false
+      notes: "Unarchiver for .rar files (non-free version) Recommendation: migrate."
+    -
+      name: "v4l2loopback-dkms"
+      version: "0.12.7-2ubuntu5.1"
+      pin_version: false
+      notes: "Source for the v4l2loopback driver (DKMS) Recommendation: migrate."
+    -
+      name: "v4l2loopback-utils"
+      version: "0.12.7-2ubuntu5.1"
+      pin_version: false
+      notes: "Commandline utilities for the for the v4l2-loopback module Recommendation: migrate."
+    -
+      name: "vlc"
+      version: "3.0.20-3ubuntu0.1~esm1"
+      pin_version: false
+      notes: "multimedia player and streamer Recommendation: migrate."
+    -
+      name: "wbritish"
+      version: "2020.12.07-2"
+      pin_version: false
+      notes: "British English dictionary words for /usr/share/dict Recommendation: migrate."
+    -
+      name: "wev"
+      version: "1.0.0-3"
+      pin_version: false
+      notes: "tool for debugging events on a Wayland window Recommendation: migrate."
+    -
+      name: "wfrench"
+      version: "1.2.7-2"
+      pin_version: false
+      notes: "French dictionary words for /usr/share/dict Recommendation: migrate."
+    -
+      name: "woeusb"
+      version: "5.2.4-1~ppa~noble"
+      pin_version: false
+      notes: "A MS Windows® USB install media preparer for GNU+Linux Recommendation: migrate."
+    -
+      name: "zlib1g-dev"
+      version: "1:1.3.dfsg-3.1ubuntu2.1"
+      pin_version: false
+      notes: "compression library - development Recommendation: migrate."
+  pip_packages: []
+  snap_packages: []
+  unsupported_selected:
+    -
+      manager: "flatpak"
+      name: "com.nonpolynomial.intiface_central"
+      version: "2.6.7"
+      pin_version: false
+      notes: "Flatpak application. Recommendation: migrate."
+    -
+      manager: "flatpak"
+      name: "org.freedesktop.Platform"
+      version: "freedesktop-sdk-25.08.7"
+      pin_version: false
+      notes: "Flatpak application. Recommendation: migrate."
+    -
+      manager: "flatpak"
+      name: "org.freedesktop.Platform.GL.default"
+      version: "25.3.3"
+      pin_version: false
+      notes: "Flatpak application. Recommendation: migrate."
+    -
+      manager: "npm_global"
+      name: "@expo/ngrok"
+      version: "4.1.3"
+      pin_version: false
+      notes: "Node.js global package/CLI tool. Recommendation: migrate."
+    -
+      manager: "npm_global"
+      name: "@openai/codex"
+      version: "0.111.0"
+      pin_version: false
+      notes: "Node.js global package/CLI tool. Recommendation: migrate."
+    -
+      manager: "npm_global"
+      name: "bun"
+      version: "1.3.10"
+      pin_version: false
+      notes: "Bun is a fast all-in-one JavaScript runtime. Recommendation: migrate."
+    -
+      manager: "npm_global"
+      name: "corepack"
+      version: "0.34.6"
+      pin_version: false
+      notes: "Node.js global package/CLI tool. Recommendation: migrate."
+    -
+      manager: "npm_global"
+      name: "npm"
+      version: "11.8.0"
+      pin_version: false
+      notes: "a package manager for JavaScript Recommendation: migrate."

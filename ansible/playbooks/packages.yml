@@ -1,0 +1,47 @@
+---
+- name: Install selected packages
+  hosts: all
+  become: true
+  vars_files:
+    - ../vars/packages.yml
+  tasks:
+    - name: Install unpinned apt packages
+      ansible.builtin.apt:
+        name: "{{ item.name }}"
+        state: present
+        update_cache: false
+      loop: "{{ package_manifest.apt_packages | rejectattr('pin_version', 'equalto', true) | list }}"
+      when: package_manifest.apt_packages | length > 0
+
+    - name: Install pinned apt packages
+      ansible.builtin.apt:
+        name: "{{ item.name }}={{ item.version }}"
+        state: present
+        update_cache: false
+      loop: "{{ package_manifest.apt_packages | selectattr('pin_version', 'equalto', true) | list }}"
+      when: package_manifest.apt_packages | length > 0
+
+    - name: Install unpinned pip user packages
+      ansible.builtin.pip:
+        name: "{{ item.name }}"
+        state: present
+        executable: pip3
+        extra_args: --user
+      loop: "{{ package_manifest.pip_packages | rejectattr('pin_version', 'equalto', true) | list }}"
+      when: package_manifest.pip_packages | length > 0
+
+    - name: Install pinned pip user packages
+      ansible.builtin.pip:
+        name: "{{ item.name }}=={{ item.version }}"
+        state: present
+        executable: pip3
+        extra_args: --user
+      loop: "{{ package_manifest.pip_packages | selectattr('pin_version', 'equalto', true) | list }}"
+      when: package_manifest.pip_packages | length > 0
+
+    - name: Install snap packages
+      community.general.snap:
+        name: "{{ item.name }}"
+        state: present
+      loop: "{{ package_manifest.snap_packages }}"
+      when: package_manifest.snap_packages | length > 0
